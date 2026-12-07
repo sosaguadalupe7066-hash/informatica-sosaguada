@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Carrera:** Tecnicatura Superior en Preceptoría
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:**sosa guadalupe
+- **Carrera:** Tecnico Superior Preceptor
+- **Cohorte / turno:**noche
+- **Fecha:**07-12-26
